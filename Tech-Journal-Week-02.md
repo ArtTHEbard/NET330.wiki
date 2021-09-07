@@ -7,3 +7,6 @@
 * assign port range vlan: `(config-if-range)switchport access vlan x`
 ### Trunk Ports
 * In the Core Switch Config Tab, provide the VLAN Number and Name, and hit "Add".
+* Under the Interfaces Tab, change the port type to "Trunk", and ensure the VLANS are selected.
+* Do the same for the Edge Switches. 
+* Only connect trunk ports to trunk ports. 
