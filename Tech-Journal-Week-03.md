@@ -5,3 +5,4 @@
 * Configure this step on the network ROUTER. 
 * `config t, interface vlan x`
 * `ip helper-address DHCP SERVER ADDRESS`
+* NOTE: VLAN 1 is turned off by default. Use `no shutdown` to turn it on and keep it on. 
