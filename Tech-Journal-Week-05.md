@@ -11,3 +11,7 @@ R1(config-if)#exit
 ```
 R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1
 ```
+### Configuring PAT
+```
+
+```
