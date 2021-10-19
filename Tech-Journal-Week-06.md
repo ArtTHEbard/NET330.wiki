@@ -17,3 +17,5 @@ Router(config-router)#exit
 * Check Authentication Status
   * Router# sh ip ospf int INTERFACE
   * Look for authentication enabled and key is set. 
+
+https://community.cisco.com/t5/networking-documents/ospf-authentication/ta-p/3131640
