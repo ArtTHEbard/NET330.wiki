@@ -14,3 +14,6 @@ Router(config)#router ospf 100
 Router(config-router)#area 2 authentication message-digest
 Router(config-router)#exit
 ```
+* Check Authentication Status
+  * Router# sh ip ospf int INTERFACE
+  * Look for authentication enabled and key is set. 
