@@ -20,3 +20,5 @@ device(config-if-e10000-1/1)# ip access-group Net1 in
 (config)# interface fastEthernet 0/0 
 (config-if)# ip access-group MYACL in
 ```
+### Notes
+* When you delete an AC make sure you delete it from the Interface as well. 
